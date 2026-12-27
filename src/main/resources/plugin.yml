@@ -1,0 +1,9 @@
+name: GunBot
+version: 1.0.0
+main: com.enderdevelopment.plugin.Main
+api-version: "1.21"
+commands:
+  gunbot:
+    description: Spawn, remove or list gun bots.
+    usage: /gunbot <spawn|remove|list>
+permission-message: You do not have permission to use this command.
